@@ -1,5 +1,7 @@
-package com.example.cicddemo;
+package com.example.cicddemo.controller;
 
+import com.example.cicddemo.dto.LoginResponse;
+import com.example.cicddemo.service.LoginService;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -13,7 +15,7 @@ public class LoginController {
     }
 
     @GetMapping("/login")
-    public LoginService.LoginResponse login() {
+    public LoginResponse login() {
         return loginService.login();
     }
 }
